@@ -1,2 +1,6 @@
-# learn-markdown
-Learn Markdown
+# README
+
+
+## resources
+
+- https://education.github.com/experiences/understanding_markdown
